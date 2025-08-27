@@ -12,7 +12,7 @@ public class WelcomeController {
 	{
 		ModelAndView mav = new ModelAndView();
 		
-		mav.addObject("msg","Welcome To Spring MVC");
+		mav.addObject("msg","Welcome To Spring MVC Started");
 		mav.setViewName("index");
 		
 		return mav;
